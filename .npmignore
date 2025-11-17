@@ -1,0 +1,26 @@
+# Source files
+src/
+__tests__/
+examples/
+test-app/
+
+# Development files
+*.test.ts
+*.spec.ts
+jest.config.js
+tsconfig.json
+.eslintrc.*
+.prettierrc.*
+
+# Environment and config
+.env*
+.vscode/
+.idea/
+
+# Build artifacts
+*.tsbuildinfo
+coverage/
+
+# Documentation (keep only essential)
+CONTRIBUTING.md
+CHANGELOG.md
