@@ -1,5 +1,5 @@
 {
-  "name": "@sendernet/sender-transactional-nodejs",
+  "name": "@sender-net/sender-transactional-nodejs",
   "version": "0.0.1",
   "description": "Sendernet transactional email nodejs API client",
   "type": "commonjs",
